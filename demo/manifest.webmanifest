@@ -1,7 +1,7 @@
 {
- "name": "BuzzOff Demo",
- "short_name": "BuzzOff Demo",
- "description": "BuzzOff mobile app with made-up demo data",
+ "name": "BuzzOff Mosquito Watch",
+ "short_name": "BuzzOff",
+ "description": "BuzzOff mobile app with live mosquito detections",
  "id": "./",
  "start_url": "./index.html",
  "scope": "./",
